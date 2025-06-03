@@ -1,0 +1,200 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{purpose}-{YY}-{####}",
+ "creation": "2025-06-02 14:41:52.459509",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "date_of_report",
+  "column_break_xezl",
+  "purpose",
+  "report_details_section",
+  "report_details",
+  "profile_of_reporter_section",
+  "profile_of_reporter",
+  "phone",
+  "email",
+  "column_break_ueer",
+  "specific_location",
+  "county",
+  "region",
+  "feedback_details_section",
+  "theme",
+  "channel",
+  "type_of_feedback",
+  "column_break_wmhm",
+  "department",
+  "project",
+  "category",
+  "section_break_wmra",
+  "action_taken",
+  "section_break_kqte",
+  "status"
+ ],
+ "fields": [
+  {
+   "default": "now",
+   "fieldname": "date_of_report",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Date of Report"
+  },
+  {
+   "fieldname": "profile_of_reporter",
+   "fieldtype": "Link",
+   "label": "Profile of Reporter",
+   "options": "Red Profile"
+  },
+  {
+   "fieldname": "purpose",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Purpose",
+   "options": "\nFeedback\nIncident\nPSS"
+  },
+  {
+   "depends_on": "eval:doc.purpose == \"Feedback\";",
+   "fieldname": "feedback_details_section",
+   "fieldtype": "Section Break",
+   "label": "Feedback Details"
+  },
+  {
+   "fieldname": "channel",
+   "fieldtype": "Select",
+   "label": "Channel",
+   "options": "\nToll Free Line\nEmail\nFeedback Box"
+  },
+  {
+   "fieldname": "theme",
+   "fieldtype": "Select",
+   "label": "Theme"
+  },
+  {
+   "fieldname": "type_of_feedback",
+   "fieldtype": "Select",
+   "label": "Type of Feedback",
+   "options": "Apreciation\nComplaint"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "column_break_xezl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wmhm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_wmra",
+   "fieldtype": "Section Break",
+   "label": "Intervention/ Action Taken"
+  },
+  {
+   "fieldname": "action_taken",
+   "fieldtype": "Table",
+   "label": "Action Taken",
+   "options": "Action Taken"
+  },
+  {
+   "fieldname": "section_break_kqte",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Open\nPending\nIn Progress\nComplete"
+  },
+  {
+   "fieldname": "profile_of_reporter_section",
+   "fieldtype": "Section Break",
+   "label": "Profile of Reporter"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "column_break_ueer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "specific_location",
+   "fieldtype": "Data",
+   "label": "Specific Location"
+  },
+  {
+   "fieldname": "county",
+   "fieldtype": "Data",
+   "label": "County"
+  },
+  {
+   "fieldname": "region",
+   "fieldtype": "Data",
+   "label": "Region"
+  },
+  {
+   "fieldname": "report_details_section",
+   "fieldtype": "Section Break",
+   "label": "Report Details"
+  },
+  {
+   "fieldname": "report_details",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Report Details"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "General\nSensitive"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-03 09:56:38.045733",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Report",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
