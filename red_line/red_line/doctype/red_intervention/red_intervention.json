@@ -1,0 +1,66 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "format:{nature_of_report} - {intervention_name}",
+ "creation": "2025-06-07 19:20:15.991482",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "nature_of_report",
+  "intervention_name",
+  "is_active"
+ ],
+ "fields": [
+  {
+   "fieldname": "nature_of_report",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Nature of Report",
+   "reqd": 1
+  },
+  {
+   "fieldname": "intervention_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Intervention Name",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-07 19:37:16.500375",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Intervention",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "intervention_name",
+ "track_changes": 1
+}

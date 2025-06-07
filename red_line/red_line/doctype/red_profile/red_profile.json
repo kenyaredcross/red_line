@@ -28,16 +28,20 @@
    "label": "Personal Profile"
   },
   {
+   "allow_in_quick_entry": 1,
    "fieldname": "phone",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Phone"
   },
   {
+   "allow_in_quick_entry": 1,
    "fieldname": "email",
    "fieldtype": "Data",
    "label": "Email"
   },
   {
+   "allow_in_quick_entry": 1,
    "fieldname": "gender",
    "fieldtype": "Select",
    "in_list_view": 1,
@@ -46,8 +50,10 @@
    "reqd": 1
   },
   {
+   "allow_in_quick_entry": 1,
    "fieldname": "age_category",
    "fieldtype": "Select",
+   "in_list_view": 1,
    "label": "Age Category",
    "options": "Unknown\nBelow 18\n18 - 30 Yrs\n31 - 65 Yrs\nOver 65 Yrs"
   },
@@ -58,13 +64,16 @@
    "label": "Location Details"
   },
   {
+   "allow_in_quick_entry": 1,
    "fieldname": "specific_location",
    "fieldtype": "Data",
    "label": "Specific Location"
   },
   {
+   "allow_in_quick_entry": 1,
    "fieldname": "county",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "County",
    "options": "County"
   },
@@ -90,15 +99,17 @@
    "fieldtype": "Column Break"
   },
   {
+   "allow_in_quick_entry": 1,
    "fieldname": "name_red_profile",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Name"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-06-02 15:42:34.090362",
+ "modified": "2025-06-07 10:06:21.441848",
  "modified_by": "Administrator",
  "module": "Red Line",
  "name": "Red Profile",

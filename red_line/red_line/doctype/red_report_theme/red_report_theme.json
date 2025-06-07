@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "format:{nature_of_report} - {theme}",
+ "creation": "2025-06-07 14:39:57.263843",
+ "description": "The PURPOSE for anyone reaching out. What is the theme of whatever they wanted to report?",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "nature_of_report",
+  "theme_name",
+  "is_active"
+ ],
+ "fields": [
+  {
+   "fieldname": "nature_of_report",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Nature of Report",
+   "options": "\nFeedback\nIncident",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "theme_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Theme or Purpose",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-07 15:50:29.985165",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Report Theme",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "show_preview_popup": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
