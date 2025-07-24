@@ -13,12 +13,17 @@
   "column_break_vvgj",
   "gender",
   "age_category",
+  "is_active",
   "location_details_section",
   "specific_location",
   "county",
   "column_break_ehcy",
   "region",
-  "country"
+  "country",
+  "section_break_jtkk",
+  "contact_group",
+  "tag",
+  "project"
  ],
  "fields": [
   {
@@ -46,8 +51,7 @@
    "fieldtype": "Select",
    "in_list_view": 1,
    "label": "Gender",
-   "options": "\nMale\nFemale\nOther\nUnknown\nPrefer Not to Say",
-   "reqd": 1
+   "options": "\nMale\nFemale\nOther\nUnknown\nPrefer Not to Say"
   },
   {
    "allow_in_quick_entry": 1,
@@ -104,12 +108,40 @@
    "fieldtype": "Data",
    "in_list_view": 1,
    "label": "Name"
+  },
+  {
+   "fieldname": "section_break_jtkk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "contact_group",
+   "fieldtype": "Table",
+   "label": "Contact Group",
+   "options": "Red Profile Group Membership"
+  },
+  {
+   "fieldname": "tag",
+   "fieldtype": "Table",
+   "label": "Tag",
+   "options": "Red Profile Tag"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Table",
+   "label": "Project",
+   "options": "Project Link"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-06-07 10:06:21.441848",
+ "modified": "2025-07-23 23:16:46.676277",
  "modified_by": "Administrator",
  "module": "Red Line",
  "name": "Red Profile",
