@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-27 16:32:40.286531",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "project_name",
+  "primary_department",
+  "primary_donor",
+  "start_date",
+  "end_date",
+  "column_break_hyrj",
+  "description",
+  "project_agreement",
+  "section_break_cdzl",
+  "project_codes",
+  "donor_codes",
+  "column_break_jszx",
+  "budget_line_codes",
+  "project_team_section",
+  "project_team",
+  "partners_and_donors_section",
+  "other_project_donors_partners"
+ ],
+ "fields": [
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Data",
+   "label": "Project Name"
+  },
+  {
+   "fieldname": "primary_department",
+   "fieldtype": "Link",
+   "label": "Primary Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "donor_codes",
+   "fieldtype": "Data",
+   "label": "Donor Codes"
+  },
+  {
+   "fieldname": "project_codes",
+   "fieldtype": "Data",
+   "label": "Project Codes"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "fieldname": "project_agreement",
+   "fieldtype": "Attach",
+   "label": "Project Agreement"
+  },
+  {
+   "fieldname": "primary_donor",
+   "fieldtype": "Link",
+   "label": "Primary Donor",
+   "options": "Company"
+  },
+  {
+   "fieldname": "other_project_donors_partners",
+   "fieldtype": "Table",
+   "label": "Other Project Donors/ Partners",
+   "options": "Red Partners Link"
+  },
+  {
+   "fieldname": "budget_line_codes",
+   "fieldtype": "Table",
+   "label": "Budget Line Codes",
+   "options": "Red Project BL codes"
+  },
+  {
+   "fieldname": "project_team",
+   "fieldtype": "Table",
+   "label": "Project Team",
+   "options": "Red Project RACI"
+  },
+  {
+   "fieldname": "column_break_hyrj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_cdzl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "project_team_section",
+   "fieldtype": "Section Break",
+   "label": "Project Team"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "partners_and_donors_section",
+   "fieldtype": "Section Break",
+   "label": "Partners and Donors"
+  },
+  {
+   "fieldname": "column_break_jszx",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-27 16:58:14.045790",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Project",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

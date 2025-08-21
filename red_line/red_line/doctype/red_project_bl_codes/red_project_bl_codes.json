@@ -1,0 +1,47 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-27 16:44:35.825525",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "budget_line_code",
+  "bl_description",
+  "amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "budget_line_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Budget Line Code"
+  },
+  {
+   "fieldname": "bl_description",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BL Description"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-27 16:48:39.184203",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Project BL codes",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

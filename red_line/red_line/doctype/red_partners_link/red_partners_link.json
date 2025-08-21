@@ -1,0 +1,56 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-27 16:38:48.259780",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "partner",
+  "support_description",
+  "support_amount",
+  "type"
+ ],
+ "fields": [
+  {
+   "fieldname": "partner",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Partner",
+   "options": "Company"
+  },
+  {
+   "fieldname": "support_description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Support Description"
+  },
+  {
+   "fieldname": "support_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Support Amount"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "\nPartner\nDonor"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-07-27 16:42:52.594451",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Partners Link",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

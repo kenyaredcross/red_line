@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:SC-INC-{YY}-{####}",
+ "creation": "2025-07-28 10:04:30.735335",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "name_of_incident",
+  "column_break_ldjx",
+  "type_of_security_incident",
+  "date_time",
+  "column_break_zyxf",
+  "county",
+  "location",
+  "section_break_jepn",
+  "incident_narative",
+  "section_break_haza",
+  "analysis",
+  "column_break_wjlu",
+  "advisory",
+  "column_break_fmxi",
+  "act",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "date_time",
+   "fieldtype": "Datetime",
+   "label": "Date and Time of Incident"
+  },
+  {
+   "fieldname": "incident_narative",
+   "fieldtype": "Text Editor",
+   "label": "Incident Narative"
+  },
+  {
+   "fieldname": "county",
+   "fieldtype": "Table MultiSelect",
+   "label": "County(ies) involved",
+   "options": "County Link"
+  },
+  {
+   "description": "Specific Locations for Incident seperated by Commas eg. Kuresoi, Eldoret etc. ",
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "label": "Location"
+  },
+  {
+   "fieldname": "type_of_security_incident",
+   "fieldtype": "Select",
+   "label": "Type of Security Incident",
+   "options": "\nTerror Related\nArmed Attacks\nInter-Clan Conflict\nProtest\nCrime"
+  },
+  {
+   "fieldname": "name_of_incident",
+   "fieldtype": "Data",
+   "label": "Name of Incident"
+  },
+  {
+   "fieldname": "column_break_ldjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jepn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_haza",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "act",
+   "fieldtype": "Select",
+   "label": "Act",
+   "options": "\nArrest\nBanditry\nBurglary\nLooting\nRobbery\nSmall Arms & Light Weapons"
+  },
+  {
+   "fieldname": "analysis",
+   "fieldtype": "Small Text",
+   "label": "Analysis"
+  },
+  {
+   "fieldname": "column_break_wjlu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "advisory",
+   "fieldtype": "Small Text",
+   "label": "Advisory"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Ongoing\nClosed"
+  },
+  {
+   "fieldname": "column_break_zyxf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_fmxi",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-21 21:35:14.490165",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Security",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Security Officer",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "name_of_incident"
+}
