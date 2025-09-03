@@ -1,0 +1,222 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-03 08:19:31.129343",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "overview_section",
+  "name_of_opportunity",
+  "date_of_call",
+  "submission_deadline",
+  "amount",
+  "column_break_bcaz",
+  "primary_department",
+  "staff_responsible",
+  "donor",
+  "name_of_contact_person",
+  "email_of_contact_person",
+  "phone_number_of_contact_person",
+  "section_break_jneq",
+  "description",
+  "section_break_oggp",
+  "thematic_area",
+  "submission_link",
+  "county",
+  "column_break_mpad",
+  "attach_final_proposal",
+  "attach_final_budget",
+  "partners_section",
+  "partners_involved",
+  "section_break_ghmp",
+  "status",
+  "column_break_cbud",
+  "submitted_on",
+  "submitted_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "name_of_opportunity",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name of Opportunity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "primary_department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Primary Department",
+   "options": "Department",
+   "reqd": 1
+  },
+  {
+   "fieldname": "donor",
+   "fieldtype": "Link",
+   "label": "Donor",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount (KES)",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "\nDraft\nUnder Review\nRejected\nAccepted\nCompleted"
+  },
+  {
+   "fieldname": "date_of_call",
+   "fieldtype": "Date",
+   "label": "Date of Call",
+   "reqd": 1
+  },
+  {
+   "fieldname": "submission_deadline",
+   "fieldtype": "Datetime",
+   "label": "Submission Deadline",
+   "reqd": 1
+  },
+  {
+   "fieldname": "submitted_on",
+   "fieldtype": "Datetime",
+   "label": "Submitted on"
+  },
+  {
+   "fieldname": "submitted_by",
+   "fieldtype": "Link",
+   "label": "Submitted By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "column_break_bcaz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "staff_responsible",
+   "fieldtype": "Link",
+   "label": "Staff Responsible",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_jneq",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "section_break_oggp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "thematic_area",
+   "fieldtype": "Select",
+   "label": "Thematic Area",
+   "options": "\nAI\nHealth\nWASH"
+  },
+  {
+   "fieldname": "submission_link",
+   "fieldtype": "Data",
+   "label": "Submission Link"
+  },
+  {
+   "fieldname": "column_break_mpad",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attach_final_proposal",
+   "fieldtype": "Attach",
+   "label": "Attach Final Proposal"
+  },
+  {
+   "fieldname": "attach_final_budget",
+   "fieldtype": "Attach",
+   "label": "Attach Final Budget"
+  },
+  {
+   "fieldname": "section_break_ghmp",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_cbud",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "overview_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "name_of_contact_person",
+   "fieldtype": "Data",
+   "label": "Name of Contact Person"
+  },
+  {
+   "fieldname": "email_of_contact_person",
+   "fieldtype": "Data",
+   "label": "Email of Contact Person"
+  },
+  {
+   "fieldname": "phone_number_of_contact_person",
+   "fieldtype": "Data",
+   "label": "Phone Number of Contact Person"
+  },
+  {
+   "default": "county",
+   "fieldname": "county",
+   "fieldtype": "Table MultiSelect",
+   "label": "County(ies) of Implementation",
+   "options": "County Link"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "partners_section",
+   "fieldtype": "Section Break",
+   "label": "Partners"
+  },
+  {
+   "fieldname": "partners_involved",
+   "fieldtype": "Table",
+   "label": "Partners Involved",
+   "options": "Red Partners Link"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-03 11:46:28.421015",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "Red Opportunity",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
