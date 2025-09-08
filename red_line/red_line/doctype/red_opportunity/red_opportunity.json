@@ -10,6 +10,7 @@
   "date_of_call",
   "submission_deadline",
   "amount",
+  "currency",
   "column_break_bcaz",
   "primary_department",
   "staff_responsible",
@@ -22,8 +23,9 @@
   "section_break_oggp",
   "thematic_area",
   "submission_link",
-  "county",
+  "sharepoint_link",
   "column_break_mpad",
+  "county",
   "attach_final_proposal",
   "attach_final_budget",
   "partners_section",
@@ -67,7 +69,7 @@
   {
    "fieldname": "amount",
    "fieldtype": "Currency",
-   "label": "Amount (KES)",
+   "label": "Amount",
    "non_negative": 1,
    "reqd": 1
   },
@@ -159,16 +161,19 @@
    "label": "Overview"
   },
   {
+   "fetch_from": "donor.company_name",
    "fieldname": "name_of_contact_person",
    "fieldtype": "Data",
    "label": "Name of Contact Person"
   },
   {
+   "fetch_from": "donor.email",
    "fieldname": "email_of_contact_person",
    "fieldtype": "Data",
    "label": "Email of Contact Person"
   },
   {
+   "fetch_from": "donor.phone_no",
    "fieldname": "phone_number_of_contact_person",
    "fieldtype": "Data",
    "label": "Phone Number of Contact Person"
@@ -178,7 +183,8 @@
    "fieldname": "county",
    "fieldtype": "Table MultiSelect",
    "label": "County(ies) of Implementation",
-   "options": "County Link"
+   "options": "County Link",
+   "reqd": 1
   },
   {
    "collapsible": 1,
@@ -191,12 +197,25 @@
    "fieldtype": "Table",
    "label": "Partners Involved",
    "options": "Red Partners Link"
+  },
+  {
+   "fieldname": "sharepoint_link",
+   "fieldtype": "Data",
+   "label": "Sharepoint/ OneDrive Link",
+   "options": "url"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-03 11:46:28.421015",
+ "modified": "2025-09-04 12:42:59.903575",
  "modified_by": "Administrator",
  "module": "Red Line",
  "name": "Red Opportunity",

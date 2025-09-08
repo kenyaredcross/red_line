@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_import": 1,
  "allow_rename": 1,
  "creation": "2025-07-21 00:30:44.788689",
  "doctype": "DocType",
@@ -17,7 +18,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-07-21 00:31:03.751749",
+ "modified": "2025-09-06 11:58:36.168178",
  "modified_by": "Administrator",
  "module": "Red Line",
  "name": "County",
@@ -37,7 +38,10 @@
   }
  ],
  "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "county",
+ "track_changes": 1
 }
