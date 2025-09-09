@@ -1,6 +1,6 @@
 {
  "actions": [],
- "allow_rename": 1,
+ "autoname": "format:PRO-{YY}-{MM}-{####}",
  "creation": "2025-09-03 08:19:31.129343",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -131,7 +131,8 @@
   {
    "fieldname": "submission_link",
    "fieldtype": "Data",
-   "label": "Submission Link"
+   "label": "Submission Link",
+   "options": "url"
   },
   {
    "fieldname": "column_break_mpad",
@@ -164,7 +165,8 @@
    "fetch_from": "donor.company_name",
    "fieldname": "name_of_contact_person",
    "fieldtype": "Data",
-   "label": "Name of Contact Person"
+   "label": "Name of Contact Person",
+   "options": "Phone"
   },
   {
    "fetch_from": "donor.email",
@@ -215,10 +217,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-09-04 12:42:59.903575",
+ "modified": "2025-09-08 12:52:55.420558",
  "modified_by": "Administrator",
  "module": "Red Line",
  "name": "Red Opportunity",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -237,5 +240,6 @@
  "row_format": "Dynamic",
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "title_field": "name_of_opportunity"
 }
