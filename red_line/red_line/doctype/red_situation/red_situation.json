@@ -1,0 +1,351 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Format: RS-{name_of_the_incident}-{####}",
+ "creation": "2026-02-10 11:40:20.227691",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "add_situation_reporter_section",
+  "name_of_the_incident",
+  "cause",
+  "column_break_pkan",
+  "type_of_the_incident",
+  "source",
+  "section_break_uutl",
+  "situation",
+  "section_break_jzdr",
+  "situation_date",
+  "column_break_leso",
+  "scene",
+  "section_break_kcie",
+  "status",
+  "column_break_oxix",
+  "county",
+  "geolocation_section",
+  "float_wjjb",
+  "geolocation",
+  "section_break_ylpu",
+  "reported_time",
+  "column_break_thzr",
+  "dispatched_time",
+  "arrival_time_section",
+  "date",
+  "column_break_cjsv",
+  "time",
+  "section_break_guhz",
+  "rescued",
+  "missing",
+  "column_break_aian",
+  "critical_casualties",
+  "fatalities",
+  "section_break_wich",
+  "households_affected",
+  "column_break_iomo",
+  "household_displaced",
+  "column_break_kbgi",
+  "houseold_reached",
+  "section_break_uhkq",
+  "damage",
+  "section_break_ujnq",
+  "krcs_response",
+  "other_fill_the_fields_where_appropriate_section",
+  "livestock_dead",
+  "water_sources_destroyed",
+  "amended_from",
+  "column_break_mhdv",
+  "no_of_infrastructure_daamage",
+  "latrines_destroyed",
+  "acreage_destroyed"
+ ],
+ "fields": [
+  {
+   "fieldname": "add_situation_reporter_section",
+   "fieldtype": "Section Break",
+   "label": "Add Situation Reporter"
+  },
+  {
+   "fieldname": "name_of_the_incident",
+   "fieldtype": "Data",
+   "label": "Name of the incident"
+  },
+  {
+   "fieldname": "type_of_the_incident",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type of the incident",
+   "options": "\nRoad Traffic Incident\nRail Traffic Incident\nAir Traffic Incident\nSchool Fires\nResidential Fire\nBusiness Premise Fire\nWildfires\nInstitutional Fires\nOther - Fire\nDisease Outbreak\nDisease Outbreak\nMpox\nCholera\nMarburg\nKala Azar\nEbola\nCovid-19\nConflict\nArmed Attacks\nTerror Attacks\nHuman-Wildlife Conflict\nCriminal Acts\nInter-Clan Conflict\nBorder Conflict\nBanditry Attack\nAquatic Incidents\nSea/Lake Incidents\nDrowning\nBoat Capsize\nCyclone\nInfrastructural Damage\nCollapsed Building\nBridge Collapse\nIdeologically Motivated Incidents\nProtests/Demonstrations\nLand Movements\nLand Movements\nLandslides\nMine Collapse\nEarthquake\nExtreme Weather Conditions\nHailstorms\nStrong Winds\nDrought\nFloods\nOther Categories\nExplosions\nOther",
+   "sort_options": 1
+  },
+  {
+   "description": "What was the cause of the inicident",
+   "fieldname": "cause",
+   "fieldtype": "Data",
+   "label": "Cause"
+  },
+  {
+   "fieldname": "section_break_uutl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "situation",
+   "fieldtype": "Text",
+   "label": "Situation"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Data",
+   "label": "Source"
+  },
+  {
+   "fieldname": "section_break_jzdr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "situation_date",
+   "fieldtype": "Date",
+   "label": "Situation date"
+  },
+  {
+   "fieldname": "section_break_kcie",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "-----------\nActive\nUnconfirmed\nArchived"
+  },
+  {
+   "fieldname": "county",
+   "fieldtype": "Select",
+   "label": "County",
+   "options": "-----------\nBaringo\nBomet\nBungoma\nBusia\nElgeyo Marakwet\nEmbu\nGarissa\nHoma Bay\nIsiolo\nKajiado\nKakamega\nKericho\nKiambu\nKilifi\nKirinyaga\nKisii\nKisumu\nKitui\nKwale\nLaikipia\nLamu\nMachakos\nMakueni\nMandera\nMarsabit\nMeru\nMigori\nMombasa\nMurang'a\nNairobi\nNakuru\nNandi\nNarok\nNyamira\nNyandarua\nNyeri\nSamburu\nSiaya\nTaita Taveta\nTana River\nTharaka Nithi\nTrans Nzoia\nTurkana\nUasin Gishu\nVihiga\nWajir\nWest Pokot\nUnknown"
+  },
+  {
+   "description": "Provide the most accurate location possible (Example format: Buruburu, Nairobi)\nThe map below will update automatically",
+   "fieldname": "scene",
+   "fieldtype": "Data",
+   "label": "Scene"
+  },
+  {
+   "fieldname": "geolocation_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "float_wjjb",
+   "fieldtype": "Float",
+   "label": "Geolocation"
+  },
+  {
+   "description": "Provide the lattitude and longitude (from Google maps) where the location search does not provide results",
+   "fieldname": "geolocation",
+   "fieldtype": "Geolocation"
+  },
+  {
+   "fieldname": "section_break_ylpu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reported_time",
+   "fieldtype": "Time",
+   "label": "Reported time"
+  },
+  {
+   "fieldname": "dispatched_time",
+   "fieldtype": "Time",
+   "label": "Dispatched time"
+  },
+  {
+   "fieldname": "arrival_time_section",
+   "fieldtype": "Section Break",
+   "label": "Arrival time"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Time",
+   "label": "Time"
+  },
+  {
+   "fieldname": "section_break_guhz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "rescued",
+   "fieldtype": "Int",
+   "label": "Rescued"
+  },
+  {
+   "fieldname": "critical_casualties",
+   "fieldtype": "Int",
+   "label": "Critical casualties"
+  },
+  {
+   "fieldname": "missing",
+   "fieldtype": "Int",
+   "label": "Missing"
+  },
+  {
+   "fieldname": "fatalities",
+   "fieldtype": "Int",
+   "label": "Fatalities"
+  },
+  {
+   "fieldname": "section_break_wich",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "Fill this field where appropriate",
+   "fieldname": "households_affected",
+   "fieldtype": "Int",
+   "label": "Households affected"
+  },
+  {
+   "description": "Total number of households forced to move from their households",
+   "fieldname": "household_displaced",
+   "fieldtype": "Int",
+   "label": "Household displaced"
+  },
+  {
+   "description": "Fill this field where appropriate",
+   "fieldname": "houseold_reached",
+   "fieldtype": "Int",
+   "label": "Houseold reached"
+  },
+  {
+   "fieldname": "section_break_uhkq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "damage",
+   "fieldtype": "Text",
+   "label": "Damage"
+  },
+  {
+   "fieldname": "section_break_ujnq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "krcs_response",
+   "fieldtype": "Text",
+   "label": "KRCS Response"
+  },
+  {
+   "fieldname": "other_fill_the_fields_where_appropriate_section",
+   "fieldtype": "Section Break",
+   "label": "Other (Fill the fields where appropriate)"
+  },
+  {
+   "description": "Include the total number of livestock dead (goats, sheep, camel etc). More details should be included in damage field",
+   "fieldname": "livestock_dead",
+   "fieldtype": "Int",
+   "label": "Livestock dead"
+  },
+  {
+   "description": "Put the number for the total number of infrastructure damaged. More details should be included in the damage field",
+   "fieldname": "no_of_infrastructure_daamage",
+   "fieldtype": "Int",
+   "label": "No. of infrastructure daamage"
+  },
+  {
+   "description": "Total number of latrines destroyed",
+   "fieldname": "latrines_destroyed",
+   "fieldtype": "Int",
+   "label": "Latrines destroyed"
+  },
+  {
+   "description": "Total number of water sources: wells, dams etc destroyed",
+   "fieldname": "water_sources_destroyed",
+   "fieldtype": "Int",
+   "label": "Water sources destroyed"
+  },
+  {
+   "description": "Fill this field where appropriate. NUmber of acreas of farmland destroyed",
+   "fieldname": "acreage_destroyed",
+   "fieldtype": "Int",
+   "label": "Acreage destroyed"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "red situation",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_pkan",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_leso",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oxix",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_thzr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_cjsv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_aian",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_iomo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_kbgi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_mhdv",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-02-10 15:47:41.481731",
+ "modified_by": "Administrator",
+ "module": "Red Line",
+ "name": "red situation",
+ "naming_rule": "Expression",
+ "owner": "matolojr@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
