@@ -1,7 +1,7 @@
 app_name = "red_line"
 app_title = "Red Line"
 app_publisher = "Kelvin Njenga"
-app_description = "KRCS Community Engagement and Response"
+app_description = "TRCS Community Engagement and Response"
 app_email = "njengasheba@gmail.com"
 app_license = "mit"
 

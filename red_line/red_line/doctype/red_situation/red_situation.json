@@ -119,7 +119,7 @@
   {
    "fieldname": "county",
    "fieldtype": "Select",
-   "label": "County",
+   "label": "Wilaya",
    "options": "-----------\nBaringo\nBomet\nBungoma\nBusia\nElgeyo Marakwet\nEmbu\nGarissa\nHoma Bay\nIsiolo\nKajiado\nKakamega\nKericho\nKiambu\nKilifi\nKirinyaga\nKisii\nKisumu\nKitui\nKwale\nLaikipia\nLamu\nMachakos\nMakueni\nMandera\nMarsabit\nMeru\nMigori\nMombasa\nMurang'a\nNairobi\nNakuru\nNandi\nNarok\nNyamira\nNyandarua\nNyeri\nSamburu\nSiaya\nTaita Taveta\nTana River\nTharaka Nithi\nTrans Nzoia\nTurkana\nUasin Gishu\nVihiga\nWajir\nWest Pokot\nUnknown"
   },
   {
@@ -233,7 +233,7 @@
   {
    "fieldname": "krcs_response",
    "fieldtype": "Text",
-   "label": "KRCS Response"
+   "label": "TRCS Response"
   },
   {
    "fieldname": "other_fill_the_fields_where_appropriate_section",

@@ -13,13 +13,13 @@
   {
    "fieldname": "county",
    "fieldtype": "Link",
-   "label": "County",
+   "label": "Wilaya",
    "options": "County"
   },
   {
    "fieldname": "sub_county",
    "fieldtype": "Data",
-   "label": "Sub County",
+   "label": "Kata",
    "unique": 1
   }
  ],

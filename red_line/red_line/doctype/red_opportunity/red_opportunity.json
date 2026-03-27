@@ -184,7 +184,7 @@
    "default": "county",
    "fieldname": "county",
    "fieldtype": "Table MultiSelect",
-   "label": "County(ies) of Implementation",
+   "label": "Wilaya(s) of Implementation",
    "options": "County Link",
    "reqd": 1
   },

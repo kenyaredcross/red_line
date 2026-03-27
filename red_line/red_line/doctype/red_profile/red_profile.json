@@ -79,7 +79,7 @@
    "fieldname": "county",
    "fieldtype": "Link",
    "in_list_view": 1,
-   "label": "County",
+   "label": "Wilaya",
    "options": "County"
   },
   {
@@ -89,7 +89,7 @@
    "read_only": 1
   },
   {
-   "default": "Kenya",
+   "default": "Tanzania",
    "fieldname": "country",
    "fieldtype": "Select",
    "label": "Country",
@@ -142,11 +142,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-07-24 15:49:23.431416",
+ "modified": "2026-03-27 06:35:43.865660",
  "modified_by": "Administrator",
  "module": "Red Line",
  "name": "Red Profile",
- "naming_rule": "Expression",
+ "naming_rule": "Expression (old style)",
  "owner": "Administrator",
  "permissions": [
   {
@@ -162,8 +162,10 @@
    "write": 1
   }
  ],
+ "quick_entry": 1,
  "row_format": "Dynamic",
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }

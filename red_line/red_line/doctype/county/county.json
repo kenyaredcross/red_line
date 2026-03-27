@@ -12,7 +12,7 @@
   {
    "fieldname": "county",
    "fieldtype": "Data",
-   "label": "County"
+   "label": "Wilaya"
   }
  ],
  "grid_page_length": 50,
